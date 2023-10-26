@@ -1,1 +1,1 @@
-[[plantuml/example.png|alt=alt text]]
+ [[/plantuml/example.png|alt=alt text]]
